@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — StageVeil</title>
+  <meta name="description" content="StageVeil Privacy Policy: 100% on-device macOS processing, zero cloud uploads, and zero personal data collection." />
+  <style>
+    :root {
+      --bg: #070911;
+      --surface: rgba(255, 255, 255, 0.045);
+      --border: rgba(255, 255, 255, 0.11);
+      --text: #f3f6fc;
+      --muted: #98a4be;
+      --cyan: #2fd6ff;
+      --indigo: #6c7bff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+      background:
+        radial-gradient(900px 520px at 50% -80px, rgba(47, 214, 255, 0.14), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 64px;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; color: var(--text); }
+    .brand-badge {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--cyan), var(--indigo));
+      display: grid; place-items: center; color: #06080f; font-weight: 900; font-size: 14px;
+    }
+    .back-link { color: var(--cyan); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .back-link:hover { text-decoration: underline; }
+    header { padding: 48px 0 28px; }
+    h1 { font-size: clamp(28px, 4.5vw, 40px); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 26px; margin-bottom: 18px;
+    }
+    .card h2 { font-size: 19px; margin-bottom: 10px; color: #fff; }
+    .card p, .card li { color: var(--muted); font-size: 15px; }
+    .card ul { margin-left: 18px; margin-top: 8px; display: grid; gap: 6px; }
+    a { color: var(--cyan); }
+    footer {
+      margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08);
+      text-align: center; color: var(--muted); font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="brand" href="index.html">
+        <div class="brand-badge">S</div>
+        <span>StageVeil</span>
+      </a>
+      <a class="back-link" href="index.html">← Back to StageVeil</a>
+    </nav>
+
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 3, 2026 • Applies to StageVeil for macOS</p>
+    </header>
+
+    <div class="card">
+      <h2>1. Zero Data Collection &amp; 100% On-Device Processing</h2>
+      <p>StageVeil is built from the ground up to protect your privacy while screen sharing. All scanning, blurring, live mirroring, and screenshot redaction happen strictly locally on your Mac:</p>
+      <ul>
+        <li>StageVeil uses Apple’s on-device <strong>Vision</strong> OCR framework, <strong>ScreenCaptureKit</strong>, and <strong>CoreImage</strong> inside your Mac’s App Sandbox.</li>
+        <li>No screenshots, video frames, detected API keys, emails, card numbers, or custom keywords ever leave your Mac.</li>
+        <li>StageVeil collects zero personal data, zero usage analytics, zero crash telemetry, and uses no third-party tracking SDKs.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. How Screen Recording Permission Is Used</h2>
+      <p>StageVeil requests macOS Screen Recording permission solely so it can:</p>
+      <ul>
+        <li>Scan your chosen window locally to detect sensitive items you want blurred.</li>
+        <li>Render your live blurred <strong>Clean Share</strong> mirror window locally on your screen.</li>
+        <li>Capture Clean Screenshots with your chosen blur shields applied when you click the Snap button.</li>
+      </ul>
+      <p style="margin-top: 8px;">Nothing captured is stored or uploaded unless you explicitly choose to save a Clean Screenshot to a folder or clipboard on your own Mac.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Mac App Store In-App Purchases</h2>
+      <p>If you unlock <strong>StageVeil Pro (Lifetime)</strong>, payment processing, receipts, and purchase restoration are handled exclusively by Apple via StoreKit 2 and the Mac App Store. StageVeil never sees or stores your payment details.</p>
+    </div>
+
+    <div class="card">
+      <h2>4. Settings Stored Locally</h2>
+      <p>Your preferences (such as chosen blur style, enabled secret categories, custom keywords, and shortcut toggles) are saved locally in macOS app preferences inside StageVeil’s App Sandbox container on your Mac.</p>
+    </div>
+
+    <div class="card">
+      <h2>5. Support &amp; Contact</h2>
+      <p>If you have any questions about this Privacy Policy or need help with StageVeil, please open a support request here: <a href="https://github.com/basujit-droid/stageveil-site/issues" target="_blank" rel="noopener">StageVeil Support Tracker</a>.</p>
+    </div>
+
+    <footer>
+      © 2026 StageVeil • <a href="index.html">Home</a> • <a href="https://github.com/basujit-droid/stageveil-site/issues" target="_blank" rel="noopener">Support</a>
+    </footer>
+  </div>
+</body>
+</html>
